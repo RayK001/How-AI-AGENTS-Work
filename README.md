@@ -63,17 +63,5 @@ python -c "import tools; print(tools.list_files()); print(tools.read_file('week1
 ### Expected output
 
 ['week1.md', 'week2.md']
-Week 1: AI Agents
-An agent runs in a loop: perceive, plan, act, observe.
-
-### PROJECT LAYOUT
-How-AI-AGENTS-Work/
-├── README.md          # Project notes and walkthrough
-├── .gitignore         # Keeps secrets and local junk out of GitHub
-├── agent.py           # Next step: the perceive -> plan -> act -> observe loop
-├── tools.py           # Block 1: sandboxed file helpers
-├── requirements.txt   # Next step: Python packages
-├── inbox/
-│   ├── week1.md       # Sample note 1
-│   └── week2.md       # Sample note 2
-└── output/            # Created/used when saving summaries (ignored locally)
+Week 1: AI Agents`.
+An agent runs in a loop: perceive, plan, act, observe`.

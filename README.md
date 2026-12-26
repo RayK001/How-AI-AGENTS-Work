@@ -63,7 +63,7 @@ python -c "import tools; print(tools.list_files()); print(tools.read_file('week1
 ### Expected output
 
 ['week1.md', 'week2.md']
-# Week 1: AI Agents
+Week 1: AI Agents
 An agent runs in a loop: perceive, plan, act, observe.
 
 ### PROJECT LAYOUT
